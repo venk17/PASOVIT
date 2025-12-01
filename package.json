@@ -1,0 +1,16 @@
+{
+  "name": "mern-ecommerce-store",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "seed": "cd backend && node seedProducts.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
